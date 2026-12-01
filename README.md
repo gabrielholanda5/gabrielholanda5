@@ -5,7 +5,6 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabrielholandap/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-gabrielholanda.onrender.com)
 
-![Gabriel GitHub stats](https://github-readme-stats.vercel.app/api?username=gabrielholanda5&show_icons=true&theme=dark)
 
 ### Tecnologias que uso
 
